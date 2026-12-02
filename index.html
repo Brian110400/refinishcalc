@@ -12,7 +12,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Ar
 .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;background:rgba(13,21,32,.94);border-bottom:1px solid var(--line);z-index:50}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
-.brand{font-weight:800;font-size:20px;text-decoration:none;color:var(--text)}
+.brand{font-weight:800;font-size:20px;text-decoration:none;color:var(--text);display:inline-flex;align-items:center;gap:10px}
+.brand img{height:38px;width:38px;border-radius:8px;display:block}
 .brand span{color:var(--teal)}
 .nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:15px}
 .hero{padding:72px 0 56px;text-align:center;background:linear-gradient(180deg,var(--bg2),var(--bg))}
@@ -41,7 +42,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="#">Refinish<span>Calc</span></a>
+<a class="brand" href="#"><img src="logo.png" alt="RefinishCalc logo">Refinish<span>Calc</span></a>
 <nav><a href="#calculators">Calculators</a><a href="#bundle">Bundle</a><a href="#faq">FAQ</a><a href="#about">About</a></nav>
 </div></header>
 
